@@ -38,9 +38,11 @@ vi /opt/tpot/etc/tpot.yml
 [...]
 ```
  
-### 4. Modify `ews.cfg` according to your own taste or as instructed:
+### 4. Modify `ews.cfg` according to your own taste or as instructed and set correct permissions:
 ```
 vi /data/ews/conf/ews.cfg
+chmod 760 /data/ews/conf/ews.cfg
+chown tpot:tpot /data/ews/conf/ews.cfg
 ```
 
 ### 5. Start T-Pot service
