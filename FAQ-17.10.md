@@ -1,7 +1,3 @@
-# Downloading T-Pot
-
-Go to the [T-Pot 17.10 release page](https://github.com/dtag-dev-sec/tpotce/releases/tag/17.10) and scroll all the way down to the bottom where you will find the **Download Section**.
-
 # Reconfigure ews.cfg
 
 ### 1. Extract `ews.cfg` from running container:
