@@ -4,4 +4,6 @@ Please be aware, that any changes will also have an effect on how T-Pot treats f
 
 The header lines of the compose files will also be used during an update (`/opt/tpot/update.sh`), modifying or deleting them will prevent you from receiving updates with regard to T-Pot's images, settings and editions.
 
-If you need further assistance regarding compose files please consult the [docker-compose documentation](https://docs.docker.com/compose/). Please understand that issues revolving around changes of the docker-compose and T-Pot services configurations will not be answered or handled by the developers.
+If you need further assistance regarding compose files please consult the [docker-compose documentation](https://docs.docker.com/compose/).
+
+Please understand that issues revolving around changes of the docker-compose and T-Pot services configurations will not be answered or handled by the developers.
