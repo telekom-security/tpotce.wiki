@@ -48,8 +48,8 @@ output {
  
 ### 4. Set correct permissions:
 ```
-chmod 760 /data/ews/conf/ews.cfg
-chown tpot:tpot /data/ews/conf/ews.cfg
+chmod 760 /data/elk/logstash.conf
+chown tpot:tpot /data/elk/logstash.conf
 ```
 
 ### 5. Adjust `tpot.yml` by adding docker volume for `logstash.conf`:
