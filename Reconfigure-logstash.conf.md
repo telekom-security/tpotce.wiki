@@ -2,7 +2,7 @@
 
 ### 1. Extract `logstash.conf` from running container:
 ```
-docker exec -it logstash ash
+docker exec -it logstash bash
 cd /etc/logstash/
 cp logstash.conf /data/elk/logstash.conf
 exit
