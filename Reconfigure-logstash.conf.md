@@ -3,7 +3,7 @@
 ### 1. Extract `logstash.conf` from running container:
 ```
 docker exec -it logstash ash
-cd /etc/logstash/conf.d/
+cd /etc/logstash/
 cp logstash.conf /data/elk/logstash.conf
 exit
 ```
@@ -69,7 +69,7 @@ vi /opt/tpot/etc/tpot.yml
     image: "dtagdevsec/logstash:1903"
     volumes:
      - /data:/data
-     - /data/elk/logstash.conf:/etc/logstash/conf.d/logstash.conf
+     - /data/elk/logstash.conf:/etc/logstash/logstash.conf
 [...]
 ```
 
